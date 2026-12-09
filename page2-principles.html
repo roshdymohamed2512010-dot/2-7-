@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. قواعد التصميم الجيد | مشروع البكالوريا 2026/2027</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="التنقل الرئيسي">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">UX</span>
+        <span>
+          مشروع UX/UI و PDCA
+          <span class="brand-sub">تانية ثانوي بكالوريا • البرمجة والذكاء الاصطناعي</span>
+        </span>
+      </a>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button">الوضع الليلي</button>
+        <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-expanded="false">القائمة</button>
+      </div>
+
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html">1. مفهوم UX و UI</a></li>
+        <li><a class="active" href="page2-principles.html">2. قواعد التصميم</a></li>
+        <li><a href="page3-ab-testing.html">3. اختبار A/B</a></li>
+        <li><a href="page4-pdca.html">4. دورة PDCA</a></li>
+        <li><a href="page5-case-study.html">5. دراسة الحالة والفريق</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="tag">الصفحة 2 من 5 • الطالب الثاني: [اكتب اسم الطالب الثاني]</span>
+      <h1>مبادئ التصميم الجيد والأخطاء الشائعة في مواقع الويب</h1>
+      <p>
+        لا يحتاج الموقع الناجح إلى ألوان مبالغ فيها، بل إلى وضوح بصري، وسهولة قراءة، وتوافق مع جميع أحجام الشاشات وذوي الاحتياجات الخاصة.
+      </p>
+      <div class="subq-box">
+        <strong>السؤال الفرعي الثاني (يُحدَّث من الحقيبة التعليمية الرسمية):</strong>
+        ما أهم مبادئ تصميم واجهات الويب الفعّالة، وما أبرز الأخطاء التي تنفّر الزوار؟
+      </div>
+    </section>
+
+    <section class="section grid-2">
+      <article class="card">
+        <h2>4 مبادئ أساسية لأي صفحة ويب ناجحة</h2>
+        <ul>
+          <li><strong>التسلسل البصري (Visual Hierarchy):</strong> إبراز العنوان الرئيسي والزر الأهم بحجم ولون مميزين.</li>
+          <li><strong>التباين وسهولة القراءة (Contrast):</strong> نص واضح على خلفية مريحة للعين دون إجهاد.</li>
+          <li><strong>التجاوب (Responsive Design):</strong> عرض سليم على الكمبيوتر والتابلت والموبايل دون تداخل.</li>
+          <li><strong>إمكانية الوصول (Accessibility):</strong> نصوص بديلة للصور، دعم لوحة المفاتيح، وخطوط واضحة.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>أخطاء شائعة تهدم تجربة المستخدم</h2>
+        <ul>
+          <li>استخدام أكثر من 5 ألوان فاقعة أو خلفيات مشتتة للنص.</li>
+          <li>ازدحام الصفحة بالإعلانات أو الأزرار دون فراغات مريحة.</li>
+          <li>خطوط صغيرة جداً أو متلاصقة تصعب قراءتها.</li>
+          <li>إخفاء زر التنقل أو جعل أسماء القوائم غامضة.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section card">
+      <h2 class="section-title">تجربة حيّة أمام اللجنة: مقارنة «قبل وبعد»</h2>
+      <p id="uiModeLabel"><strong>الوضع الحالي: تصميم سيئ (ألوان متنافرة + خط صغير + زحمة)</strong></p>
+
+      <div style="display:flex; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem;">
+        <button id="btnBadUi" class="btn btn-outline" type="button">عرض التصميم السيئ (قبل)</button>
+        <button id="btnGoodUi" class="btn btn-accent" type="button">تطبيق مبادئ UX/UI (بعد)</button>
+      </div>
+
+      <div id="demoStage" class="demo-stage bad-ui">
+        <div class="demo-nav">
+          <span>الرئيسية</span>
+          <span>الدروس</span>
+          <span>الامتحانات</span>
+          <span>النتائج</span>
+          <span>تواصل معنا</span>
+        </div>
+        <h3>منصة المراجعة السريعة للطلاب</h3>
+        <p>
+          هنا تجد ملخصات مادة البرمجة والذكاء الاصطناعي مرتبة حسب الوحدات الدراسية، مع تدريبات عملية تساعدك على فهم الدروس بسرعة.
+        </p>
+        <button class="demo-cta" type="button">ابدأ المذاكرة الآن</button>
+      </div>
+    </section>
+
+    <section class="section card">
+      <h2 class="section-title">مختبر حجم الخط وسهولة القراءة</h2>
+      <div class="range-row">
+        <label for="fontSlider"><strong>حرّك المؤشر لتجربة حجم الخط:</strong></label>
+        <input id="fontSlider" type="range" min="10" max="26" value="16" />
+        <span id="fontValue">16px (ممتاز ومريح للقراءة)</span>
+      </div>
+      <p id="fontSample" style="margin-top:1rem; padding:1rem; border:1px solid var(--border); border-radius:10px;">
+        هذا نص تجريبي لاختبار راحة القراءة: اختيار حجم خط مناسب بين 16 و18 بكسل للمحتوى الأساسي يقلل إجهاد العين ويزيد مدة بقاء الزائر في الصفحة.
+      </p>
+    </section>
+
+    <nav class="pager" aria-label="تنقل بين الصفحات">
+      <a class="btn btn-outline" href="index.html">→ السابق: مفهوم UX و UI</a>
+      <a class="btn btn-primary" href="page3-ab-testing.html">التالي: اختبار A/B ←</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    مشروع بحثي • الصف الثاني الثانوي (نظام البكالوريا المصرية 2026/2027) • مادة البرمجة والذكاء الاصطناعي
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

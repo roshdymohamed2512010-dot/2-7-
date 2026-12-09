@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3. تقييم المواقع واختبار A/B | مشروع البكالوريا 2026/2027</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="التنقل الرئيسي">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">UX</span>
+        <span>
+          مشروع UX/UI و PDCA
+          <span class="brand-sub">تانية ثانوي بكالوريا • البرمجة والذكاء الاصطناعي</span>
+        </span>
+      </a>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button">الوضع الليلي</button>
+        <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-expanded="false">القائمة</button>
+      </div>
+
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html">1. مفهوم UX و UI</a></li>
+        <li><a href="page2-principles.html">2. قواعد التصميم</a></li>
+        <li><a class="active" href="page3-ab-testing.html">3. اختبار A/B</a></li>
+        <li><a href="page4-pdca.html">4. دورة PDCA</a></li>
+        <li><a href="page5-case-study.html">5. دراسة الحالة والفريق</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="tag">الصفحة 3 من 5 • الطالب الثالث: [اكتب اسم الطالب الثالث]</span>
+      <h1>تقييم المواقع الإلكترونية واختبارات A/B (A/B Testing)</h1>
+      <p>
+        بدلاً من الاعتماد على التخمين أو الذوق الشخصي، يقيس المطورون أداء الموقع بالأرقام الحقيقية من خلال مقارنة نسختين لنفس الصفحة ومعرفة أيهما يحقق هدفاً أفضل.
+      </p>
+      <div class="subq-box">
+        <strong>السؤال الفرعي الثالث (يُحدَّث من الحقيبة التعليمية الرسمية):</strong>
+        كيف يتم تقييم أداء واجهات المواقع علمياً باستخدام مؤشرات القياس واختبارات A/B؟
+      </div>
+    </section>
+
+    <section class="section grid-3">
+      <article class="card">
+        <h3>1. نسبة النقر (CTR)</h3>
+        <p>نسبة الزوار الذين ضغطوا على الزر أو الرابط المستهدف مقارنة بإجمالي عدد من شاهدوه.</p>
+      </article>
+      <article class="card">
+        <h3>2. معدل التحويل (Conversion)</h3>
+        <p>نسبة المستخدمين الذين أكملوا الهدف المطلوب فعلاً مثل التسجيل أو تحميل الملف.</p>
+      </article>
+      <article class="card">
+        <h3>3. معدل الارتداد (Bounce Rate)</h3>
+        <p>نسبة من يغادرون الصفحة فوراً دون تفاعل؛ ارتفاعه يدل غالباً على صعوبة الواجهة.</p>
+      </article>
+    </section>
+
+    <section class="section card">
+      <h2 class="section-title">محاكاة اختبار A/B تفاعلي (جرّبه مع اللجنة الآن)</h2>
+      <p>
+        افترض أننا نختبر بطاقتين لدعوة الطلاب للتسجيل في مسابقة البرمجة. اطلب من الحاضرين اختيار البطاقة الأكثر جذباً ووضوحاً وشاهد تغيّر النسبة مباشرة:
+      </p>
+
+      <div class="grid-2" style="margin-top:1rem;">
+        <div class="ab-card">
+          <div>
+            <strong>النسخة (A) — تصميم تقليدي عام</strong>
+            <div class="ab-preview-a" style="margin-top:0.75rem;">
+              <p style="margin:0 0 0.6rem;">نموذج اشتراك</p>
+              <small>اضغط هنا لإرسال البيانات</small>
+            </div>
+          </div>
+          <button id="voteA" class="btn btn-outline" type="button">أفضّل النسخة (A)</button>
+        </div>
+
+        <div class="ab-card">
+          <div>
+            <strong>النسخة (B) — تصميم واضح ومحفّز</strong>
+            <div class="ab-preview-b" style="margin-top:0.75rem;">
+              <p style="margin:0 0 0.4rem; font-weight:800;">سجّل في مسابقة البرمجة خلال 30 ثانية</p>
+              <small>احصل على شهادة مشاركة وتدريب مجاني</small>
+            </div>
+          </div>
+          <button id="voteB" class="btn btn-primary" type="button">أفضّل النسخة (B)</button>
+        </div>
+      </div>
+
+      <div style="margin-top:1.5rem;">
+        <div style="display:flex; justify-content:space-between; font-weight:700;">
+          <span>نتائج النسخة (A): <span id="countA">0</span> صوت</span>
+          <span id="pctA">0%</span>
+        </div>
+        <div class="bar-track"><div id="barA" class="bar-fill"></div></div>
+
+        <div style="display:flex; justify-content:space-between; font-weight:700; margin-top:0.9rem;">
+          <span>نتائج النسخة (B): <span id="countB">0</span> صوت</span>
+          <span id="pctB">0%</span>
+        </div>
+        <div class="bar-track"><div id="barB" class="bar-fill b"></div></div>
+
+        <p id="abWinner" style="margin-top:1rem; font-weight:700; color:var(--primary);"></p>
+        <button id="resetAB" class="btn btn-outline" type="button">تصفير النتائج لبدء تصويت جديد</button>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="تنقل بين الصفحات">
+      <a class="btn btn-outline" href="page2-principles.html">→ السابق: قواعد التصميم</a>
+      <a class="btn btn-primary" href="page4-pdca.html">التالي: دورة PDCA ←</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    مشروع بحثي • الصف الثاني الثانوي (نظام البكالوريا المصرية 2026/2027) • مادة البرمجة والذكاء الاصطناعي
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

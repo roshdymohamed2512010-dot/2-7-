@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. دورة التحسين التكراري PDCA | مشروع البكالوريا 2026/2027</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="التنقل الرئيسي">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">UX</span>
+        <span>
+          مشروع UX/UI و PDCA
+          <span class="brand-sub">تانية ثانوي بكالوريا • البرمجة والذكاء الاصطناعي</span>
+        </span>
+      </a>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button">الوضع الليلي</button>
+        <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-expanded="false">القائمة</button>
+      </div>
+
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html">1. مفهوم UX و UI</a></li>
+        <li><a href="page2-principles.html">2. قواعد التصميم</a></li>
+        <li><a href="page3-ab-testing.html">3. اختبار A/B</a></li>
+        <li><a class="active" href="page4-pdca.html">4. دورة PDCA</a></li>
+        <li><a href="page5-case-study.html">5. دراسة الحالة والفريق</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="tag">الصفحة 4 من 5 • الطالب الرابع: [اكتب اسم الطالب الرابع]</span>
+      <h1>دورة التحسين التكراري المستمر (PDCA Cycle) في تطوير المواقع</h1>
+      <p>
+        إطلاق الموقع ليس نهاية المشروع بل بدايته؛ تساعد دورة PDCA (Plan - Do - Check - Act) فرق التطوير على تحسين تجربة المستخدم في حلقات متكررة ومقاسة.
+      </p>
+      <div class="subq-box">
+        <strong>السؤال الفرعي الرابع (يُحدَّث من الحقيبة التعليمية الرسمية):</strong>
+        كيف تُطبَّق مراحل دورة التحسين التكراري (PDCA) لتطوير جودة المواقع الإلكترونية باستمرار؟
+      </div>
+    </section>
+
+    <section class="section grid-2">
+      <div class="card">
+        <h2 class="section-title">اضغط على أي مرحلة لاستكشافها:</h2>
+        <div class="pdca-grid">
+          <button class="pdca-step active" type="button" data-pdca="plan">
+            <span class="code">المرحلة 1 • P</span>
+            <span class="title">خطط (Plan)</span>
+          </button>
+          <button class="pdca-step" type="button" data-pdca="do">
+            <span class="code">المرحلة 2 • D</span>
+            <span class="title">نفّذ (Do)</span>
+          </button>
+          <button class="pdca-step" type="button" data-pdca="check">
+            <span class="code">المرحلة 3 • C</span>
+            <span class="title">افحص (Check)</span>
+          </button>
+          <button class="pdca-step" type="button" data-pdca="act">
+            <span class="code">المرحلة 4 • A</span>
+            <span class="title">صحّح (Act)</span>
+          </button>
+        </div>
+      </div>
+
+      <article class="card" aria-live="polite">
+        <h2 id="pdcaTitle">1. خطط (Plan) — تحديد المشكلة والهدف</h2>
+        <p id="pdcaDesc">
+          نجمع شكاوى المستخدمين أو نلاحظ أين يتوقف الزوار في الموقع، ثم نضع فرضية قابلة للقياس.
+        </p>
+        <div class="subq-box" style="margin-top:1rem;">
+          <span id="pdcaExample">
+            مثال عملي: لاحظنا أن 60% من الطلاب يغلقون صفحة التسجيل لأنها تطلب 10 خانات دفعة واحدة. الهدف: تبسيط النموذج إلى 3 خانات فقط.
+          </span>
+        </div>
+      </article>
+    </section>
+
+    <section class="section card">
+      <h2 class="section-title">لماذا نسميها «دورة تكرارية» وليست خطوة واحدة؟</h2>
+      <p>
+        لأن احتياجات المستخدمين والأجهزة تتغير باستمرار. بعد إتمام المرحلة الرابعة (Act) ونجاح التعديل، يبدأ الفريق دورة جديدة لحل مشكلة أخرى أو تحسين سرعة الموقع أو إضافة ميزة جديدة، وهو ما يتكامل مباشرة مع اختبارات A/B ومؤشرات الأداء.
+      </p>
+    </section>
+
+    <nav class="pager" aria-label="تنقل بين الصفحات">
+      <a class="btn btn-outline" href="page3-ab-testing.html">→ السابق: اختبار A/B</a>
+      <a class="btn btn-primary" href="page5-case-study.html">التالي: دراسة الحالة والفريق ←</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    مشروع بحثي • الصف الثاني الثانوي (نظام البكالوريا المصرية 2026/2027) • مادة البرمجة والذكاء الاصطناعي
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

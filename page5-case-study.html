@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5. دراسة الحالة والفريق والمراجع | مشروع البكالوريا 2026/2027</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="التنقل الرئيسي">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">UX</span>
+        <span>
+          مشروع UX/UI و PDCA
+          <span class="brand-sub">تانية ثانوي بكالوريا • البرمجة والذكاء الاصطناعي</span>
+        </span>
+      </a>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button">الوضع الليلي</button>
+        <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-expanded="false">القائمة</button>
+      </div>
+
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html">1. مفهوم UX و UI</a></li>
+        <li><a href="page2-principles.html">2. قواعد التصميم</a></li>
+        <li><a href="page3-ab-testing.html">3. اختبار A/B</a></li>
+        <li><a href="page4-pdca.html">4. دورة PDCA</a></li>
+        <li><a class="active" href="page5-case-study.html">5. دراسة الحالة والفريق</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="tag">الصفحة 5 من 5 • الطالب الخامس: [اكتب اسم الطالب الخامس]</span>
+      <h1>دراسة حالة متكاملة، فريق العمل، ومصادر البحث</h1>
+      <p>
+        تربط هذه الصفحة جميع مفاهيم المشروع (UX/UI، قواعد التصميم، اختبار A/B، ودورة PDCA) في مثال عملي واحد لتطوير منصة تعليمية، إلى جانب توثيق أدوار المجموعة والمراجع.
+      </p>
+      <div class="subq-box">
+        <strong>السؤال الفرعي الخامس (يُحدَّث من الحقيبة التعليمية الرسمية):</strong>
+        كيف تتكامل خطوات التصميم والتقييم والتحسين المستمر في تطوير مشروع ويب حقيقي؟
+      </div>
+    </section>
+
+    <section class="section card">
+      <h2 class="section-title">تتبع تطور المنصة التعليمية عبر 3 إصدارات</h2>
+      <div class="tab-group">
+        <button class="tab-btn active" type="button" data-case-tab="v1">الإصدار 1 (قبل التحسين)</button>
+        <button class="tab-btn" type="button" data-case-tab="v2">الإصدار 2 (بعد UI و A/B)</button>
+        <button class="tab-btn" type="button" data-case-tab="v3">الإصدار 3 (بعد دورة PDCA)</button>
+      </div>
+
+      <div class="quiz-item" style="margin-bottom:0;">
+        <h3 id="caseTitle" style="margin-top:0;">النسخة الأولى (V1) — قبل تطبيق مبادئ UX/UI</h3>
+        <p id="caseBody">
+          صفحة منصة تعليمية فيها قوائم مزدحمة، ألوان باهتة، وزر «ابدأ الدرس» مخفي أسفل الصفحة دون أي هيكلة واضحة.
+        </p>
+        <strong id="caseMetric" style="color:var(--accent);">
+          مؤشر الأداء: وقت العثور على الدرس 48 ثانية • نسبة إكمال المهمة: 45%
+        </strong>
+      </div>
+    </section>
+
+    <section class="section card">
+      <h2 class="section-title">فريق العمل وتوزيع الأدوار (5 طلاب)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>رقم الصفحة</th>
+              <th>اسم الطالب</th>
+              <th>المحور المسؤول عنه</th>
+              <th>المكون التفاعلي المصمَّم</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>الصفحة 1</td>
+              <td>[اسم الطالب 1]</td>
+              <td>المقدمة والفرق بين UX و UI</td>
+              <td>اختبار تصنيف تفاعلي (UX أم UI)</td>
+            </tr>
+            <tr>
+              <td>الصفحة 2</td>
+              <td>[اسم الطالب 2]</td>
+              <td>قواعد التصميم الجيد والأخطاء الشائعة</td>
+              <td>محول «قبل / بعد» + مختبر حجم الخط</td>
+            </tr>
+            <tr>
+              <td>الصفحة 3</td>
+              <td>[اسم الطالب 3]</td>
+              <td>تقييم المواقع واختبارات A/B</td>
+              <td>محاكاة تصويت A/B Test برسم بياني حي</td>
+            </tr>
+            <tr>
+              <td>الصفحة 4</td>
+              <td>[اسم الطالب 4]</td>
+              <td>دورة التحسين التكراري (PDCA)</td>
+              <td>مخطط PDCA التفاعلي بالأمثلة</td>
+            </tr>
+            <tr>
+              <td>الصفحة 5</td>
+              <td>[اسم الطالب 5]</td>
+              <td>دراسة الحالة، التجميع، والمراجع</td>
+              <td>مستعرض تطور الإصدارات + جدول الفريق</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section card">
+      <h2 class="section-title">المراجع والمصادر المعتمدة</h2>
+      <ul>
+        <li>الحقيبة التعليمية الرسمية لمادة البرمجة والذكاء الاصطناعي — الصف الثاني الثانوي (وزارة التربية والتعليم، 2026/2027).</li>
+        <li>معايير إتاحة محتوى الويب (WCAG) الصادرة عن منظمة W3C لتسهيل القراءة والتباين.</li>
+        <li>مفاهيم Nielsen Norman Group الأساسية حول قابلية الاستخدام (Usability) واختبارات A/B.</li>
+      </ul>
+    </section>
+
+    <nav class="pager" aria-label="تنقل بين الصفحات">
+      <a class="btn btn-outline" href="page4-pdca.html">→ السابق: دورة PDCA</a>
+      <a class="btn btn-primary" href="index.html">العودة للصفحة الرئيسية</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    مشروع بحثي • الصف الثاني الثانوي (نظام البكالوريا المصرية 2026/2027) • مادة البرمجة والذكاء الاصطناعي
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
